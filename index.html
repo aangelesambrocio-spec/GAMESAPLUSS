@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GAMESA+: más sabor, más experiencias, más para ti. Descubre juegos, recetas, promociones y recompensas.">
+  <meta name="theme-color" content="#ffd52a">
+  <title>GAMESA+ | Más sabor, más experiencias</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Tu momento Gamesa tiene más para ti <span>✦</span> Descubre, juega y gana</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="GAMESA+ inicio">
+      <img src="img/logo.svg" alt="GAMESA+" class="brand-logo" width="142" height="48" decoding="async">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#escanea">Escanea y gana</a>
+      <a href="#juega">Juega</a>
+      <a href="#recetas">Recetas</a>
+      <a href="#promos">Promociones</a>
+      <a href="#recompensas">Recompensas</a>
+    </nav>
+    <a class="points-pill" href="#recompensas"><span>★</span> <b id="headerPoints">250</b> pts</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">BIENVENIDO A TU LADO MÁS GAMESA</span>
+        <h1>¿Qué se te antoja <em>hoy?</em></h1>
+        <p>Tu momento Gamesa ahora tiene más: juega, descubre recetas, aprovecha promociones y convierte tus productos favoritos en recompensas.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#escanea">Quiero ganar puntos <span>→</span></a>
+          <a class="text-link" href="#juega">Explorar experiencias</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span>Un solo lugar para disfrutar más cada momento.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-sun"></div>
+        <div class="hero-sticker sticker-top">¡Qué rico!</div>
+        <img src="img/hero-galletas.svg" alt="Ilustración de galletas con chispas de chocolate" class="hero-cookie" width="600" height="470" fetchpriority="high" decoding="async">
+        <div class="hero-sticker sticker-bottom">MÁS<br>SABOR <b>+</b></div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="benefit-strip">
+      <div><span>◎</span><b>Escanea</b><small>tus productos</small></div>
+      <div><span>✧</span><b>Acumula</b><small>puntos</small></div>
+      <div><span>♧</span><b>Disfruta</b><small>recompensas</small></div>
+      <div><span>♡</span><b>Comparte</b><small>momentos</small></div>
+    </section>
+
+    <section class="section-wrap scan-section" id="escanea">
+      <div class="section-heading">
+        <span class="eyebrow">CADA PRODUCTO CUENTA</span>
+        <h2>Escanea y <em>gana</em></h2>
+        <p>Registra el código de tu producto Gamesa y suma puntos para acercarte a nuevas experiencias.</p>
+      </div>
+      <div class="scan-card">
+        <div class="scan-visual">
+          <div class="scan-ring"><span>▦</span><small>GAMESA+</small></div>
+          <div class="floating-cookie">🍪</div>
+        </div>
+        <div class="scan-content">
+          <span class="mini-label">TU SIGUIENTE RECOMPENSA EMPIEZA AQUÍ</span>
+          <h3>¿Tienes un producto Gamesa?</h3>
+          <p>En esta demostración puedes probar el registro con un código de ejemplo. En una versión real, el código QR o de empaque se validaría con el sistema de Gamesa.</p>
+          <label for="productCode">Código de demostración</label>
+          <div class="code-entry"><input id="productCode" type="text" maxlength="12" placeholder="Ej. GAMESA123" autocomplete="off"><button class="btn btn-red" id="scanButton">Registrar código</button></div>
+          <p class="helper">Prueba con <b>GAMESA123</b> para sumar 50 puntos.</p>
+          <div id="scanMessage" class="feedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="games-section" id="juega">
+      <div class="section-wrap">
+        <div class="section-heading heading-light">
+          <span class="eyebrow">UN BREAK TAMBIÉN PUEDE PREMIARTE</span>
+          <h2>Es momento de <em>jugar</em></h2>
+          <p>Desconéctate un ratito, supera retos y suma puntos.</p>
+        </div>
+        <div class="game-grid">
+          <article class="game-card game-challenge">
+            <div class="game-art"><span class="game-burst">RETO<br>EXPRESS</span><div class="game-cookie">🍪</div><span class="game-number">01</span></div>
+            <div class="game-info"><span class="mini-label">RETO DEL DÍA</span><h3>Trivia Gamesa</h3><p>Responde una pregunta y demuestra cuánto sabes.</p><button class="btn btn-yellow" id="triviaStart">Jugar trivia <span>→</span></button></div>
+          </article>
+          <article class="game-card game-memory">
+            <div class="game-art"><span class="memory-tile">G+</span><span class="memory-tile">?</span><span class="memory-tile">🍪</span><span class="memory-tile">?</span><span class="game-number">02</span></div>
+            <div class="game-info"><span class="mini-label">ENTRENA TU MEMORIA</span><h3>Memoria Gamesa</h3><p>Encuentra las parejas de galletas y completa el tablero.</p><button class="btn btn-yellow" id="memoryStart">Jugar memoria <span>→</span></button></div>
+          </article>
+        </div>
+        <div class="game-panel" id="gamePanel" hidden>
+          <div class="game-panel-head"><h3 id="gameTitle">Trivia Gamesa</h3><button class="close-game" id="closeGame" aria-label="Cerrar juego">×</button></div>
+          <div id="gameContent"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap recipes-section" id="recetas">
+      <div class="section-heading">
+        <span class="eyebrow">INSPIRACIÓN PARA COMPARTIR</span>
+        <h2>Un antojo, muchas <em>ideas</em></h2>
+        <p>Recetas fáciles para darle un giro delicioso a tus galletas favoritas.</p>
+      </div>
+      <div class="recipe-grid">
+        <article class="recipe-card"><img src="img/receta-brownie.svg" alt="Brownies con trozos de galleta" width="500" height="320" loading="lazy" decoding="async"><div class="recipe-body"><span class="recipe-tag">FÁCIL · 30 MIN</span><h3>Brownies con Chokis</h3><p>Un clásico chocolatoso con un toque crujiente.</p><button class="recipe-link" data-recipe="brownie">Ver receta <span>→</span></button></div></article>
+        <article class="recipe-card"><img src="img/receta-pay.svg" alt="Pay frío de galletas" width="500" height="320" loading="lazy" decoding="async"><div class="recipe-body"><span class="recipe-tag">FÁCIL · 20 MIN + REFRIGERACIÓN</span><h3>Pay frío de galletas</h3><p>Capas cremosas y textura de galleta en cada bocado.</p><button class="recipe-link" data-recipe="pay">Ver receta <span>→</span></button></div></article>
+        <article class="recipe-card"><img src="img/receta-vaso.svg" alt="Postre de galleta servido en vaso" width="500" height="320" loading="lazy" decoding="async"><div class="recipe-body"><span class="recipe-tag">MUY FÁCIL · 15 MIN</span><h3>Postre en vasito</h3><p>Una idea práctica para consentirte en cualquier momento.</p><button class="recipe-link" data-recipe="vasito">Ver receta <span>→</span></button></div></article>
+      </div>
+      <div class="recipe-detail" id="recipeDetail" hidden></div>
+    </section>
+
+    <section class="promo-section" id="promos">
+      <div class="section-wrap promo-layout">
+        <div class="promo-copy"><span class="eyebrow">NO TE PIERDAS LO BUENO</span><h2>Más momentos.<br><em>Más beneficios.</em></h2><p>Encuentra dinámicas, novedades y promociones especiales para disfrutar tus productos Gamesa.</p><a href="#recompensas" class="btn btn-dark">Descubrir recompensas <span>→</span></a></div>
+        <div class="promo-ticket"><span class="ticket-small">GAMESA+ PRESENTA</span><div class="ticket-star">✦</div><h3>Tu próxima<br>experiencia<br>puede estar aquí.</h3><p>Consulta las dinámicas disponibles y participa.</p><span class="ticket-code">G+ · DISFRUTA MÁS</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap rewards-section" id="recompensas">
+      <div class="rewards-top">
+        <div class="section-heading"><span class="eyebrow">TUS PUNTOS, TUS MOMENTOS</span><h2>Lo bueno se <em>premia</em></h2><p>Acumula puntos con tus productos y actividades para canjear experiencias.</p></div>
+        <div class="points-card"><span>✦ TU SALDO DE PUNTOS</span><strong id="rewardPoints">250</strong><small>puntos disponibles</small><div class="progress-track"><div id="pointsProgress" class="progress-fill"></div></div><small id="progressText">Te faltan 250 puntos para tu siguiente nivel.</small></div>
+      </div>
+      <div class="reward-grid">
+        <article class="reward-card"><div class="reward-icon reward-cinema">🎟️</div><span class="reward-cost">500 PTS</span><h3>Experiencia de cine</h3><p>Una propuesta de recompensa para disfrutar una salida especial.</p><button class="btn btn-outline redeem" data-cost="500" data-name="Experiencia de cine">Canjear</button></article>
+        <article class="reward-card"><div class="reward-icon reward-snack">🍿</div><span class="reward-cost">300 PTS</span><h3>Combo de antojo</h3><p>Una combinación para acompañar tu película o tarde favorita.</p><button class="btn btn-outline redeem" data-cost="300" data-name="Combo de antojo">Canjear</button></article>
+        <article class="reward-card"><div class="reward-icon reward-surprise">🎁</div><span class="reward-cost">150 PTS</span><h3>Sorpresa Gamesa</h3><p>Una recompensa especial para celebrar tus momentos.</p><button class="btn btn-outline redeem" data-cost="150" data-name="Sorpresa Gamesa">Canjear</button></article>
+      </div>
+      <p class="disclaimer">Prototipo escolar: los puntos y canjes son demostrativos y no representan promociones vigentes ni un programa oficial de Gamesa.</p>
+    </section>
+
+    <section class="cinema-section">
+      <div class="section-wrap cinema-layout">
+        <div class="cinema-visual"><div class="cinema-ticket"><span>GAMESA+</span><strong>×</strong><span>CINÉPOLIS</span><small>UNA COLABORACIÓN PROPUESTA</small></div><div class="popcorn">🍿</div></div>
+        <div class="cinema-copy"><span class="eyebrow">UNA IDEA PARA DISFRUTAR MÁS</span><h2>GAMESA+ <em>×</em> Cinépolis</h2><p>Una propuesta de colaboración que conecta el gusto por las galletas con experiencias de entretenimiento. Los usuarios podrían acumular puntos y acceder a dinámicas o recompensas relacionadas con el cine.</p><span class="proposal-note">Alianza conceptual propuesta para el proyecto académico; no es una colaboración oficial.</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap chatbot-section">
+      <div class="chatbot-card">
+        <div class="chatbot-avatar">G<span>+</span></div>
+        <div class="chatbot-copy"><span class="eyebrow">AQUÍ ESTAMOS PARA AYUDARTE</span><h2>¡Hola! Soy <em>Gami</em></h2><p>Tu compañero para descubrir recetas, juegos y cómo funcionan tus puntos.</p></div>
+        <div class="chatbot-widget"><div class="chat-head"><span class="online-dot"></span> Gami · Asistente GAMESA+</div><div class="chat-messages" id="chatMessages"><p class="bot-message">¡Holaaa! ¿Qué te gustaría descubrir hoy?</p></div><div class="chat-options"><button data-chat="¿Cómo gano puntos?">Ganar puntos</button><button data-chat="¿Qué recetas hay?">Ver recetas</button><button data-chat="¿Qué puedo canjear?">Recompensas</button></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a href="#inicio"><img src="img/logo.svg" alt="GAMESA+" class="footer-logo" width="142" height="48" loading="lazy" decoding="async"></a><p>Más sabor, más experiencias, más para ti.</p><div class="footer-links"><a href="#escanea">Escanea</a><a href="#juega">Juega</a><a href="#recetas">Recetas</a><a href="#recompensas">Recompensas</a></div></div>
+    <div class="footer-bottom"><span>© 2026 GAMESA+ · Proyecto académico conceptual.</span><span>Una propuesta estudiantil independiente. No afiliada oficialmente a Gamesa ni a Cinépolis.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
